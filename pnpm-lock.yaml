@@ -193,7 +193,7 @@ importers:
         version: 0.49.0
       '@primer/octicons':
         specifier: ^19.15.1
-        version: 19.42.0
+        version: 19.43.0
 
 packages:
 
@@ -204,8 +204,8 @@ packages:
   '@material-symbols/svg-400@0.49.0':
     resolution: {integrity: sha512-zXwn52xxfAqmmHdhiNmuP3qqHqr/xRp7XchR38Rfujk8kdx2jg4xmv9uLobU2nYHPMnaXew8eU3KadrdZqF2sA==}
 
-  '@primer/octicons@19.42.0':
-    resolution: {integrity: sha512-MEcHxVxNHu1I2Ndk5Mcwp7tfBiDk/EpytDJgKOfE2ldqIczWucVrZNeNU4wtEN5mnNudZ0YL5G0spax3bSMT4w==}
+  '@primer/octicons@19.43.0':
+    resolution: {integrity: sha512-sOFYFCvZm6Nk7SgjfGk801rWIN2XzwsbDrDLzJcQi+YeeFBWMCgEX9OPJc7/9HDYAUF3LeYiAFgXFDWeiPl1kA==}
 
   object-assign@4.1.1:
     resolution: {integrity: sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg==}
@@ -217,7 +217,7 @@ snapshots:
 
   '@material-symbols/svg-400@0.49.0': {}
 
-  '@primer/octicons@19.42.0':
+  '@primer/octicons@19.43.0':
     dependencies:
       object-assign: 4.1.1
 

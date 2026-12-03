@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.5](https://github.com/chiva/labelito/compare/v1.0.4...v1.0.5) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update non-major dependencies ([#179](https://github.com/chiva/labelito/issues/179)) ([de3c99c](https://github.com/chiva/labelito/commit/de3c99c41fd2ae6acb0be8cd19aca0c0d18d8f51))
+
 ## [1.0.4](https://github.com/chiva/labelito/compare/v1.0.3...v1.0.4) (2026-11-23)
 
 

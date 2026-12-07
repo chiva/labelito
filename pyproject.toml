@@ -59,7 +59,7 @@ Issues = "https://github.com/chiva/labelito/issues"
 test = ["pytest==9.2.0", "pytest-cov==7.1.0", "pytest-asyncio==1.5.0", "httpx2==2.17.1"]
 lint = ["ruff==0.17.6"]
 typing = ["mypy==2.4.1", "types-PyYAML==6.0.12.20261122", "types-Pillow==10.2.0.20240822"]
-license = ["pip-licenses==5.5.5"]
+license = ["pip-licenses==6.0.1"]
 # End-to-end harness: drives a real uvicorn process with a real browser. Opt-in (the e2e suite is
 # deselected by default via `-m "not e2e"`), and needs a one-time `uv run playwright install
 # chromium` to download the browser. Used by both `pytest -m e2e` and scripts/dev-harness.py.

@@ -20,10 +20,10 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
-    "fastapi==0.165.0",
-    "uvicorn[standard]==0.54.0",
+    "fastapi==0.165.1",
+    "uvicorn[standard]==0.55.0",
     "pydantic==2.14.4",
-    "pydantic-settings==2.16.3",
+    "pydantic-settings==2.16.4",
     "Pillow==13.0.0",
     "cairosvg==2.9.1",
     "python-barcode[images]==0.16.1",
@@ -56,7 +56,7 @@ Issues = "https://github.com/chiva/labelito/issues"
 
 [dependency-groups]
 # httpx2 is the backend starlette.testclient is built for (TestClient does `import httpx2 as httpx`).
-test = ["pytest==9.2.0", "pytest-cov==7.1.0", "pytest-asyncio==1.5.0", "httpx2==2.16.2"]
+test = ["pytest==9.2.0", "pytest-cov==7.1.0", "pytest-asyncio==1.5.0", "httpx2==2.17.1"]
 lint = ["ruff==0.17.6"]
 typing = ["mypy==2.4.1", "types-PyYAML==6.0.12.20261122", "types-Pillow==10.2.0.20240822"]
 license = ["pip-licenses==5.5.5"]

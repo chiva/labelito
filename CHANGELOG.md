@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.6](https://github.com/chiva/labelito/compare/v1.0.5...v1.0.6) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @material-symbols/svg-400 to ^0.50.0 ([#188](https://github.com/chiva/labelito/issues/188)) ([495faa4](https://github.com/chiva/labelito/commit/495faa4b4974c1cad30fb3223ed3585b0a55fd49))
+
 ## [1.0.5](https://github.com/chiva/labelito/compare/v1.0.4...v1.0.5) (2026-12-08)
 
 

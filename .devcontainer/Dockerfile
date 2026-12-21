@@ -6,7 +6,7 @@ ARG YQ_VERSION=v4.48.1
 ARG NODE_MAJOR=24
 
 # uv from the official distroless image — same source the production builder stage uses.
-COPY --from=ghcr.io/astral-sh/uv:latest@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 /uv /uvx /usr/local/bin/
+COPY --from=ghcr.io/astral-sh/uv:latest@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f /uv /uvx /usr/local/bin/
 
 # CLI tool belt for day-to-day development, plus the system libraries labelito needs
 # (mirroring the production Dockerfile):

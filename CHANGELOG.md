@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.8](https://github.com/chiva/labelito/compare/v1.0.7...v1.0.8) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update icon collections ([#195](https://github.com/chiva/labelito/issues/195)) ([f0ec6cf](https://github.com/chiva/labelito/commit/f0ec6cf616da2d8e521cda09f4eb883db597f583))
+* **deps:** update non-major dependencies ([#194](https://github.com/chiva/labelito/issues/194)) ([07ededd](https://github.com/chiva/labelito/commit/07ededdc85fbb3d119cbd85d00a3160b3586b4be))
+
 ## [1.0.7](https://github.com/chiva/labelito/compare/v1.0.6...v1.0.7) (2026-12-15)
 
 

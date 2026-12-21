@@ -189,11 +189,11 @@ importers:
         specifier: ^7.0.0
         version: 7.3.1
       '@material-symbols/svg-400':
-        specifier: ^0.50.0
-        version: 0.50.0
+        specifier: ^0.51.0
+        version: 0.51.0
       '@primer/octicons':
         specifier: ^19.15.1
-        version: 19.43.0
+        version: 19.44.0
 
 packages:
 
@@ -201,11 +201,11 @@ packages:
     resolution: {integrity: sha512-wmglKKPDIkgV3aWlZzWECCPoGIkYCulzBwxG9+w7rc5BGapZ6cPMpoPOT8k36J0Ni7PPX6c/rsoMWfS4d1MUMg==}
     engines: {node: '>=6'}
 
-  '@material-symbols/svg-400@0.50.0':
-    resolution: {integrity: sha512-P0ELoXdhLrTo9jK789a334ejHxuwQwdfseR9V6vo3ogDBh5KTHw/GLLI/f5lngMZ/fyn2zQux6jGOEgnkV39Jw==}
+  '@material-symbols/svg-400@0.51.0':
+    resolution: {integrity: sha512-PYDkdBO+hmIkI+2+AKXdQChuF7r+s6YvjfOJG9HaNE8K6e2t6lYb5xjTt+iu8LwJQsc0oOBwKj0n97wgge/Uxg==}
 
-  '@primer/octicons@19.43.0':
-    resolution: {integrity: sha512-sOFYFCvZm6Nk7SgjfGk801rWIN2XzwsbDrDLzJcQi+YeeFBWMCgEX9OPJc7/9HDYAUF3LeYiAFgXFDWeiPl1kA==}
+  '@primer/octicons@19.44.0':
+    resolution: {integrity: sha512-QkvD8hhD3/9NW2PazZe1zUAjnsO0HjYriofbShIKwnzZ8s/XOeKn1RsEU9h1zIqxqUx+0rGsVTOBuzxpRgcc9w==}
 
   object-assign@4.1.1:
     resolution: {integrity: sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg==}
@@ -215,9 +215,9 @@ snapshots:
 
   '@fortawesome/fontawesome-free@7.3.1': {}
 
-  '@material-symbols/svg-400@0.50.0': {}
+  '@material-symbols/svg-400@0.51.0': {}
 
-  '@primer/octicons@19.43.0':
+  '@primer/octicons@19.44.0':
     dependencies:
       object-assign: 4.1.1
 

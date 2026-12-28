@@ -20,7 +20,7 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
-    "fastapi==0.168.3",
+    "fastapi==0.168.4",
     "uvicorn[standard]==0.58.0",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
@@ -34,13 +34,13 @@ dependencies = [
     "brother_ql_next==0.12.0",
     "PyYAML==6.0.5",
     "Jinja2==3.1.6",
-    "python-multipart==0.0.36",
+    "python-multipart==0.0.37",
     "prometheus-client==0.27.0",
     # 2.1.1 is the release whose server API this code targets: 2.x renamed FastMCP to MCPServer and
     # moved every transport setting off the constructor, so 1.x cannot run it. No ceiling — every
     # other dependency here is declared the same way, and a ceiling is the wrong tool for keeping a
     # major out of a lock refresh (see renovate.json: rangeStrategy "pin" is what does that).
-    "mcp==2.3.0",
+    "mcp==2.4.1",
     # OAuth 2.0 Resource Server (OIDC) validation for the /mcp endpoint. PyJWT ships PyJWKClient,
     # which fetches an IdP's JWKS, caches signing keys by kid, and refetches on an unknown kid
     # (key rotation). The [crypto] extra pulls in `cryptography` for RS256/ES256 verification.
@@ -56,9 +56,9 @@ Issues = "https://github.com/chiva/labelito/issues"
 
 [dependency-groups]
 # httpx2 is the backend starlette.testclient is built for (TestClient does `import httpx2 as httpx`).
-test = ["pytest==9.2.0", "pytest-cov==7.1.0", "pytest-asyncio==1.5.0", "httpx2==2.18.1"]
+test = ["pytest==9.2.0", "pytest-cov==7.1.0", "pytest-asyncio==1.5.0", "httpx2==2.18.2"]
 lint = ["ruff==0.17.8"]
-typing = ["mypy==2.5.0", "types-PyYAML==6.0.12.20261217", "types-Pillow==10.2.0.20240822"]
+typing = ["mypy==2.5.0", "types-PyYAML==6.0.12.20261223", "types-Pillow==10.2.0.20240822"]
 license = ["pip-licenses==6.0.2"]
 # End-to-end harness: drives a real uvicorn process with a real browser. Opt-in (the e2e suite is
 # deselected by default via `-m "not e2e"`), and needs a one-time `uv run playwright install

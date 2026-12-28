@@ -46,7 +46,7 @@ RUN bash scripts/fetch-icons.sh /icons
 # the image bakes exactly the reviewed bytes; the running app never downloads a font. The fetcher
 # is standard-library Python, so the stage reuses the runtime base image and needs no project deps.
 # $BUILDPLATFORM: font files are arch-independent, so this never needs to run under QEMU.
-FROM --platform=$BUILDPLATFORM python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS label-fonts
+FROM --platform=$BUILDPLATFORM python:3.13-slim-trixie@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f AS label-fonts
 WORKDIR /build
 COPY app/render/font_manifest.json ./app/render/font_manifest.json
 COPY scripts/fetch_label_fonts.py ./scripts/fetch_label_fonts.py
@@ -57,7 +57,7 @@ RUN python scripts/fetch_label_fonts.py /label-fonts
 # the venv is built against the builder's glibc, so builder and runtime must not drift apart.
 # A bare `python:3.13-slim` floats to whatever Debian is current, silently diverging from the
 # builder on the next Debian release. Renovate's dockerfile manager bumps both tag and digest.
-FROM python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+FROM python:3.13-slim-trixie@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f
 
 # libcairo2 is the runtime backing cairosvg (icon-collection SVG rasterization).
 # libfribidi0 completes Pillow's raqm text layout: the wheel bundles raqm and HarfBuzz but loads
